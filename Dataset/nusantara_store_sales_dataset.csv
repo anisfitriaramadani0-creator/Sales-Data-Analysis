@@ -1,0 +1,121 @@
+﻿Order_ID,Order_Date,Product,Category,Unit_Price,Quantity,Region,Payment_Method,Sales_Channel
+NS-0001,2025-01-13,Keyboard,Electronics,145000,3,Bandung,E-Wallet,Website
+NS-0002,2025-12-13,Keyboard,Electronics,145000,5,Jakarta,Kartu Debit,Website
+NS-0003,2025-02-17,Wireless Mouse,Electronics,85000,2,Bandung,Transfer Bank,Social Media
+NS-0004,2025-11-29,USB Flash Drive,Electronics,65000,5,Yogyakarta,E-Wallet,Marketplace
+NS-0005,2025-05-23,Storage Box,Home & Living,45000,1,Bandung,Kartu Debit,Marketplace
+NS-0006,2025-03-21,Notebook,Stationery,18000,2,Surabaya,Transfer Bank,Website
+NS-0007,2025-02-19,Backpack,Accessories,210000,3,Surabaya,COD,Website
+NS-0008,2025-10-02,Water Bottle,Accessories,55000,1,,Transfer Bank,Social Media
+NS-0009,2025-11-18,Notebook,Stationery,18000,5,Surabaya,E-Wallet,Social Media
+NS-0010,2025-01-24,Keyboard,Electronics,145000,2,Surabaya,Transfer Bank,Website
+NS-0011,2025-07-14,Keyboard,Electronics,145000,3,Yogyakarta,COD,Website
+NS-0012,2025-07-01,Ballpoint Pen Set,Stationery,25000,2,Surabaya,Transfer Bank,Social Media
+NS-0013,2025-10-01,Headset,Electronics,175000,2,Bandung,Kartu Debit,Marketplace
+NS-0014,2025-11-24,Notebook,Stationery,18000,5,Bandung,COD,Website
+NS-0015,2025-01-17,USB Flash Drive,Electronics,65000,3,Yogyakarta,COD,Website
+NS-0016,2025-10-18,USB Flash Drive,Electronics,65000,3,Bandung,Kartu Debit,Marketplace
+NS-0017,2025-03-15,Water Bottle,Accessories,55000,3,Bandung,E-Wallet,Social Media
+NS-0018,2025-10-03,Desk Lamp,Home & Living,125000,3,Semarang,Kartu Debit,Social Media
+NS-0019,2025-07-05,Backpack,Accessories,210000,2,Bandung,Kartu Debit,Website
+NS-0020,2025-02-26,Wireless Mouse,Electronics,85000,2,Bandung,Kartu Debit,Social Media
+NS-0021,2025-07-17,Keyboard,Electronics,145000,4,Semarang,Kartu Debit,Social Media
+NS-0022,2025-10-11,Notebook,Stationery,18000,1,Jakarta,COD,Social Media
+NS-0023,2025-02-27,,Stationery,25000,3,Yogyakarta,E-Wallet,Marketplace
+NS-0024,2025-05-15,Wireless Mouse,Electronics,85000,5,Bandung,Transfer Bank,Social Media
+NS-0025,2025-11-24,Notebook,Stationery,18000,5,Semarang,E-Wallet,Website
+NS-0026,2025-03-24,Ballpoint Pen Set,Stationery,25000,5,Semarang,Transfer Bank,Social Media
+NS-0027,2025-09-08,Ballpoint Pen Set,Stationery,25000,1,Jakarta,COD,Marketplace
+NS-0028,2025-01-30,USB Flash Drive,Electronics,65000,2,Semarang,Transfer Bank,Website
+NS-0029,2025-02-05,Water Bottle,Accessories,55000,5,Bandung,E-Wallet,Social Media
+NS-0030,2025-10-09,Water Bottle,Accessories,55000,2,Surabaya,Kartu Debit,Website
+NS-0031,2025-12-20,Desk Lamp,Home & Living,125000,2,Surabaya,Kartu Debit,Social Media
+NS-0032,2025-08-13,Ballpoint Pen Set,Stationery,25000,5,Yogyakarta,Transfer Bank,Website
+NS-0033,2025-02-02,USB Flash Drive,Electronics,65000,3,Jakarta,E-Wallet,Social Media
+NS-0034,2025-01-04,USB Flash Drive,Electronics,65000,1,Jakarta,E-Wallet,Website
+NS-0035,2025-06-19,Wireless Mouse,Electronics,85000,1,Semarang,E-Wallet,Marketplace
+NS-0036,2025-04-20,Water Bottle,Accessories,55000,5,Bandung,Kartu Debit,Website
+NS-0037,2025-07-28,Water Bottle,Accessories,55000,2,Jakarta,Transfer Bank,Social Media
+NS-0038,2025-07-01,Backpack,Accessories,210000,4,Yogyakarta,Kartu Debit,Social Media
+NS-0039,2025-12-11,Wireless Mouse,Electronics,85000,1,Jakarta,Kartu Debit,Social Media
+NS-0040,2025-02-25,Ballpoint Pen Set,Stationery,25000,2,Bandung,E-Wallet,Social Media
+NS-0041,2025-03-13,Water Bottle,Accessories,55000,4,Bandung,COD,Marketplace
+NS-0042,2025-02-08,USB Flash Drive,Electronics,65000,4,Semarang,Transfer Bank,Website
+NS-0043,2025-01-08,Desk Lamp,Home & Living,125000,1,Bandung,E-Wallet,Marketplace
+NS-0044,2025-09-04,Water Bottle,Accessories,55000,2,Yogyakarta,Transfer Bank,Website
+NS-0045,2025-01-02,Backpack,Accessories,210000,4,Surabaya,Kartu Debit,Marketplace
+NS-0046,2025-12-23,Backpack,Accessories,210000,5,Yogyakarta,E-Wallet,Website
+NS-0047,2025-04-22,Notebook,Stationery,18000,1,Semarang,Transfer Bank,Social Media
+NS-0048,2025-01-30,Ballpoint Pen Set,Stationery,25000,1,Semarang,Kartu Debit,Social Media
+NS-0049,2025-03-22,Desk Lamp,Home & Living,125000,1,Semarang,Transfer Bank,Website
+NS-0050,2025-11-01,Keyboard,Electronics,145000,1,Bandung,Kartu Debit,Website
+NS-0051,2025-05-07,Storage Box,Home & Living,45000,5,Semarang,Transfer Bank,Social Media
+NS-0052,2025-08-03,Keyboard,Electronics,145000,5,Semarang,,Marketplace
+NS-0053,2025-12-09,USB Flash Drive,Electronics,65000,3,Bandung,COD,Marketplace
+NS-0054,2025-12-10,Headset,Electronics,175000,3,Yogyakarta,COD,Website
+NS-0055,2025-08-23,Wireless Mouse,Electronics,85000,5,Semarang,Transfer Bank,Website
+NS-0056,2025-04-20,Desk Lamp,Home & Living,125000,5,Surabaya,E-Wallet,Marketplace
+NS-0057,2025-05-06,Keyboard,Electronics,145000,3,Surabaya,E-Wallet,Marketplace
+NS-0058,2025-12-27,Desk Lamp,Home & Living,125000,3,Semarang,Transfer Bank,Social Media
+NS-0059,2025-06-03,Desk Lamp,Home & Living,125000,1,Bandung,COD,Website
+NS-0060,2025-10-11,Keyboard,Electronics,145000,2,Surabaya,COD,Social Media
+NS-0061,2025-06-25,USB Flash Drive,Electronics,65000,2,Surabaya,Kartu Debit,Marketplace
+NS-0062,2025-02-17,Wireless Mouse,Electronics,85000,4,Surabaya,Transfer Bank,Website
+NS-0063,2025-03-08,Ballpoint Pen Set,Stationery,25000,3,Bandung,Kartu Debit,Social Media
+NS-0064,2025-10-15,Backpack,Accessories,210000,1,Jakarta,Transfer Bank,Social Media
+NS-0065,2025-10-07,Headset,Electronics,175000,1,Surabaya,E-Wallet,Marketplace
+NS-0066,2025-01-22,Headset,Electronics,175000,3,Surabaya,Transfer Bank,Marketplace
+NS-0067,2025-12-16,USB Flash Drive,Electronics,65000,2,Jakarta,COD,Social Media
+NS-0068,2025-11-14,Backpack,Accessories,210000,2,Bandung,E-Wallet,Website
+NS-0069,2025-01-13,Backpack,Accessories,210000,2,Surabaya,Kartu Debit,Social Media
+NS-0070,2025-05-17,USB Flash Drive,Electronics,65000,2,Jakarta,Kartu Debit,Website
+NS-0071,2025-04-24,Water Bottle,Accessories,55000,2,Yogyakarta,COD,Marketplace
+NS-0072,2025-04-25,USB Flash Drive,Electronics,65000,1,Bandung,Kartu Debit,Marketplace
+NS-0073,2025-02-05,Notebook,Stationery,18000,3,Surabaya,Kartu Debit,Social Media
+NS-0074,2025-06-19,Desk Lamp,Home & Living,125000,1,Jakarta,COD,Website
+NS-0075,2025-05-16,Storage Box,Home & Living,45000,1,Jakarta,Kartu Debit,Marketplace
+NS-0076,2025-08-12,Ballpoint Pen Set,Stationery,25000,5,Semarang,Transfer Bank,Marketplace
+NS-0077,2025-04-08,Storage Box,Home & Living,45000,3,Jakarta,Kartu Debit,Website
+NS-0078,2025-10-03,Desk Lamp,Home & Living,125000,2,Surabaya,Kartu Debit,Website
+NS-0079,2025-11-16,Ballpoint Pen Set,Stationery,25000,3,Jakarta,COD,Social Media
+NS-0080,2025-12-08,Notebook,Stationery,18000,4,Surabaya,Kartu Debit,Social Media
+NS-0081,2025-10-11,Notebook,Stationery,18000,2,Bandung,Kartu Debit,Social Media
+NS-0082,2025-12-13,Backpack,Accessories,210000,2,Semarang,COD,Marketplace
+NS-0083,2025-01-01,Desk Lamp,Home & Living,125000,3,Surabaya,E-Wallet,Marketplace
+NS-0084,2025-11-07,Storage Box,Home & Living,45000,3,Yogyakarta,Kartu Debit,Marketplace
+NS-0085,2025-09-19,USB Flash Drive,Electronics,65000,4,Bandung,Transfer Bank,Marketplace
+NS-0086,2025-12-06,Desk Lamp,Home & Living,125000,5,Surabaya,Transfer Bank,Website
+NS-0087,2025-04-26,Notebook,Stationery,18000,2,Bandung,Transfer Bank,Website
+NS-0088,2025-09-01,USB Flash Drive,Electronics,65000,5,Jakarta,Kartu Debit,Marketplace
+NS-0089,2025/13/40,Storage Box,Home & Living,45000,4,Yogyakarta,Kartu Debit,Website
+NS-0090,2025-12-02,Headset,Electronics,175000,1,Jakarta,Kartu Debit,Website
+NS-0091,2025-12-23,Headset,Electronics,175000,5,Yogyakarta,Transfer Bank,Social Media
+NS-0092,2025-03-04,USB Flash Drive,Electronics,65000,4,Bandung,Kartu Debit,Social Media
+NS-0093,2025-10-14,Desk Lamp,Home & Living,125000,5,Surabaya,Kartu Debit,Social Media
+NS-0094,2025-08-07,Desk Lamp,Home & Living,125000,5,Yogyakarta,E-Wallet,Social Media
+NS-0095,2025-08-19,Water Bottle,Accessories,55000,3,Bandung,COD,Social Media
+NS-0096,2025-11-17,Water Bottle,Accessories,55000,2,Surabaya,Kartu Debit,Website
+NS-0097,2025-05-01,Notebook,Stationery,18000,3,Surabaya,COD,Social Media
+NS-0098,2025-03-12,Keyboard,Electronics,145000,2,Bandung,Kartu Debit,Social Media
+NS-0099,2025-12-28,Headset,Electronics,175000,2,Jakarta,Kartu Debit,Marketplace
+NS-0100,2025-10-05,Ballpoint Pen Set,Stationery,25000,4,Yogyakarta,Transfer Bank,Website
+NS-0101,2025-07-19,Backpack,Accessories,210000,5,Jakarta,Kartu Debit,Marketplace
+NS-0102,2025-06-30,Wireless Mouse,Electronics,85000,3,Yogyakarta,Kartu Debit,Social Media
+NS-0103,2025-11-05,Desk Lamp,Home & Living,125000,2,Yogyakarta,E-Wallet,Marketplace
+NS-0104,2025-09-06,Backpack,Accessories,210000,1,Yogyakarta,COD,Social Media
+NS-0105,2025-03-26,Backpack,electronics,210000,4,Bandung,Transfer Bank,Marketplace
+NS-0106,2025-10-16,Storage Box,Home & Living,45000,1,Jakarta,Kartu Debit,Website
+NS-0107,2025-04-04,Water Bottle,Accessories,55000,1,Surabaya,Kartu Debit,Marketplace
+NS-0108,2025-08-21,USB Flash Drive,Electronics,65000,3,Surabaya,Kartu Debit,Marketplace
+NS-0109,2025-05-10,Backpack,Accessories,210000,1,Yogyakarta,Transfer Bank,Social Media
+NS-0110,2025-01-27,Desk Lamp,Home & Living,125000,3,Bandung,Transfer Bank,Social Media
+NS-0110,2025-01-27,Desk Lamp,Home & Living,125000,3,Bandung,Transfer Bank,Social Media
+NS-0112,2025-05-03,Headset,Electronics,175000,2,Yogyakarta,Transfer Bank,Social Media
+NS-0113,2025-08-27,USB Flash Drive,Electronics,65000,3,Surabaya,E-Wallet,Social Media
+NS-0114,2025-02-28,Storage Box,Home & Living,45000,2,Surabaya,Transfer Bank,Social Media
+NS-0115,2025-06-09,Wireless Mouse,Electronics,85000,5,Yogyakarta,Kartu Debit,Social Media
+NS-0116,2025-02-08,USB Flash Drive,Electronics,65000,5,Bandung,Transfer Bank,Social Media
+NS-0117,2025-12-17,Notebook,Stationery,18000,5,Jakarta,Transfer Bank,Marketplace
+NS-0118,2025-08-08,Desk Lamp,Home & Living,125000,3,Jakarta,COD,Website
+NS-0119,2025-09-08,Backpack,Accessories,210000,1,Yogyakarta,COD,Social Media
+NS-0120,2025-12-29,Water Bottle,Accessories,55000,2,Yogyakarta,E-Wallet,Social Media
